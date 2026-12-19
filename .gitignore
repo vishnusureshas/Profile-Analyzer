@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment files / secrets
+.env
+.env*.local
+
+# Build outputs and generated native projects
+dist/
+build/
+.expo/
+.expo-shared/
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+
+# Tooling / logs
+.gradle/
+.cxx/
+*.log
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Signing / certificates
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
